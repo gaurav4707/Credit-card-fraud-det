@@ -1,0 +1,16 @@
+# Dataset
+data/creditcard.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated files
+logs/
+exports/
+
+# Models
+models/*.pkl
